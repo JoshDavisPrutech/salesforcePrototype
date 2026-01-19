@@ -1,0 +1,19 @@
+{
+  "apiName": "Opportunity",
+  "label": "Opportunity",
+  "pluralLabel": "Opportunities",
+  "icon": "standard:opportunity",
+  "nameField": "Name",
+  "fields": [
+    { "apiName": "Name", "label": "Opportunity Name", "type": "text", "required": true },
+    { "apiName": "AccountId", "label": "Account", "type": "lookup", "referenceTo": "Account" },
+    { "apiName": "Amount", "label": "Amount", "type": "currency" },
+    { "apiName": "CloseDate", "label": "Close Date", "type": "date", "required": true },
+    { "apiName": "StageName", "label": "Stage", "type": "picklist", "required": true, "options": ["Prospecting", "Qualification", "Needs Analysis", "Value Proposition", "Id. Decision Makers", "Perception Analysis", "Proposal/Price Quote", "Negotiation/Review", "Closed Won", "Closed Lost"] },
+    { "apiName": "Probability", "label": "Probability (%)", "type": "percent" },
+    { "apiName": "Type", "label": "Type", "type": "picklist", "options": ["Existing Customer - Upgrade", "Existing Customer - Replacement", "Existing Customer - Downgrade", "New Customer"] },
+    { "apiName": "LeadSource", "label": "Lead Source", "type": "picklist", "options": ["Web", "Phone Inquiry", "Partner Referral", "Purchased List", "Other"] },
+    { "apiName": "NextStep", "label": "Next Step", "type": "text" },
+    { "apiName": "Description", "label": "Description", "type": "textarea" }
+  ]
+}

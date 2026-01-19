@@ -1,0 +1,63 @@
+{
+  "type": "RecordPage",
+  "object": "Account",
+  "layout": "TwoColumn",
+  "header": {
+    "type": "RecordHeader",
+    "showHighlights": true,
+    "highlightFields": ["Industry", "Phone", "AnnualRevenue"]
+  },
+  "leftRegions": [
+    {
+      "type": "Tabs",
+      "tabs": [
+        {
+          "label": "Details",
+          "sections": [
+            {
+              "label": "Account Information",
+              "columns": 2,
+              "fields": ["Name", "Industry", "Type", "Phone", "Website", "AnnualRevenue", "NumberOfEmployees"]
+            },
+            {
+              "label": "Address Information",
+              "columns": 2,
+              "fields": ["BillingStreet", "BillingCity", "BillingState", "BillingPostalCode", "BillingCountry"]
+            },
+            {
+              "label": "Additional Information",
+              "columns": 1,
+              "fields": ["Description"],
+              "collapsible": true,
+              "collapsed": true
+            }
+          ]
+        },
+        {
+          "label": "Related Lists",
+          "components": [
+            { "type": "RelatedList", "object": "Contact", "relationship": "Contacts", "columns": ["Name", "Title", "Email", "Phone"], "limit": 10 },
+            { "type": "RelatedList", "object": "Opportunity", "relationship": "Opportunities", "columns": ["Name", "Amount", "StageName", "CloseDate"], "limit": 10 }
+          ]
+        },
+        {
+          "label": "Approvals",
+          "components": [
+            {
+              "type": "ApprovalProcess",
+              "showTimeline": true,
+              "showHistory": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rightRegions": [
+    {
+      "type": "ActivityTimeline",
+      "title": "Activity",
+      "showFilter": true
+    }
+  ]
+}

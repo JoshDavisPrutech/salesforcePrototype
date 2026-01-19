@@ -1,0 +1,435 @@
+{
+  "activities": {
+    "001xx000003DGbYAAW": [
+      {
+        "id": "act-001",
+        "type": "call",
+        "title": "Discovery Call with John Smith",
+        "description": "Discussed Q1 pipeline and expansion opportunities",
+        "datetime": "2026-01-18T10:30:00Z",
+        "user": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" },
+        "fields": [
+          { "label": "Duration", "value": "32 minutes" },
+          { "label": "Result", "value": "Positive - Follow up scheduled" }
+        ]
+      },
+      {
+        "id": "act-002",
+        "type": "email",
+        "title": "Re: Proposal for Enterprise License",
+        "description": "Sent updated pricing proposal with volume discounts",
+        "datetime": "2026-01-17T15:45:00Z",
+        "user": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" }
+      },
+      {
+        "id": "act-003",
+        "type": "event",
+        "title": "Product Demo Meeting",
+        "description": "Virtual demo of new features for Q2",
+        "datetime": "2026-01-16T14:00:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+        "fields": [
+          { "label": "Location", "value": "Zoom Meeting" },
+          { "label": "Attendees", "value": "5 participants" },
+          { "label": "Duration", "value": "1 hour" }
+        ]
+      },
+      {
+        "id": "act-004",
+        "type": "task",
+        "title": "Send contract for review",
+        "description": "Prepare and send final contract documents",
+        "datetime": "2026-01-15T09:00:00Z",
+        "user": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" },
+        "fields": [
+          { "label": "Status", "value": "Completed" },
+          { "label": "Priority", "value": "High" }
+        ]
+      },
+      {
+        "id": "act-005",
+        "type": "call",
+        "title": "Follow-up Call",
+        "description": "Quick check-in on contract status",
+        "datetime": "2026-01-14T11:00:00Z",
+        "user": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" },
+        "fields": [
+          { "label": "Duration", "value": "8 minutes" },
+          { "label": "Result", "value": "Left voicemail" }
+        ]
+      },
+      {
+        "id": "act-006",
+        "type": "email",
+        "title": "Introduction Email",
+        "description": "Initial outreach with company overview",
+        "datetime": "2026-01-10T08:30:00Z",
+        "user": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" }
+      }
+    ],
+    "001xx000003DGbZAAW": [
+      {
+        "id": "act-101",
+        "type": "event",
+        "title": "Quarterly Business Review",
+        "description": "Q4 review and Q1 planning session",
+        "datetime": "2026-01-17T10:00:00Z",
+        "user": { "id": "005xx000001SvojAAC", "name": "David Kim" },
+        "fields": [
+          { "label": "Location", "value": "Client HQ - Conference Room A" },
+          { "label": "Duration", "value": "2 hours" }
+        ]
+      },
+      {
+        "id": "act-102",
+        "type": "task",
+        "title": "Prepare QBR presentation",
+        "description": "Create slides for quarterly review",
+        "datetime": "2026-01-16T16:00:00Z",
+        "user": { "id": "005xx000001SvojAAC", "name": "David Kim" },
+        "fields": [
+          { "label": "Status", "value": "Completed" }
+        ]
+      },
+      {
+        "id": "act-103",
+        "type": "email",
+        "title": "Meeting Confirmation",
+        "description": "Confirmed QBR meeting details and agenda",
+        "datetime": "2026-01-15T14:20:00Z",
+        "user": { "id": "005xx000001SvojAAC", "name": "David Kim" }
+      },
+      {
+        "id": "act-104",
+        "type": "call",
+        "title": "Budget Discussion",
+        "description": "Reviewed 2026 budget allocation for media services",
+        "datetime": "2026-01-12T09:30:00Z",
+        "user": { "id": "005xx000001SvojAAC", "name": "David Kim" },
+        "fields": [
+          { "label": "Duration", "value": "45 minutes" },
+          { "label": "Result", "value": "Budget approved" }
+        ]
+      }
+    ],
+    "001xx000003DGbaAAG": [
+      {
+        "id": "act-201",
+        "type": "call",
+        "title": "Initial Discovery Call",
+        "description": "First call to understand healthcare requirements",
+        "datetime": "2026-01-18T09:00:00Z",
+        "user": { "id": "005xx000001SvokAAC", "name": "Emily Thompson" },
+        "fields": [
+          { "label": "Duration", "value": "45 minutes" },
+          { "label": "Result", "value": "Qualified - scheduling demo" }
+        ]
+      },
+      {
+        "id": "act-202",
+        "type": "email",
+        "title": "Healthcare Solutions Overview",
+        "description": "Sent industry-specific case studies and compliance info",
+        "datetime": "2026-01-17T11:30:00Z",
+        "user": { "id": "005xx000001SvokAAC", "name": "Emily Thompson" }
+      },
+      {
+        "id": "act-203",
+        "type": "task",
+        "title": "Research HIPAA requirements",
+        "description": "Document compliance requirements for healthcare prospect",
+        "datetime": "2026-01-16T14:00:00Z",
+        "user": { "id": "005xx000001SvokAAC", "name": "Emily Thompson" },
+        "fields": [
+          { "label": "Status", "value": "Completed" },
+          { "label": "Priority", "value": "High" }
+        ]
+      }
+    ],
+    "001xx000003DGbbAAG": [
+      {
+        "id": "act-301",
+        "type": "event",
+        "title": "Factory Tour",
+        "description": "On-site visit to manufacturing facility",
+        "datetime": "2026-01-15T10:00:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+        "fields": [
+          { "label": "Location", "value": "Seattle Manufacturing Plant" },
+          { "label": "Duration", "value": "4 hours" },
+          { "label": "Attendees", "value": "3 team members" }
+        ]
+      },
+      {
+        "id": "act-302",
+        "type": "call",
+        "title": "Supply Chain Review",
+        "description": "Discussed integration with existing supply chain systems",
+        "datetime": "2026-01-13T14:00:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+        "fields": [
+          { "label": "Duration", "value": "1 hour" },
+          { "label": "Result", "value": "Technical requirements documented" }
+        ]
+      },
+      {
+        "id": "act-303",
+        "type": "email",
+        "title": "Integration Specifications",
+        "description": "Sent technical documentation for ERP integration",
+        "datetime": "2026-01-12T09:15:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" }
+      },
+      {
+        "id": "act-304",
+        "type": "task",
+        "title": "Create integration proposal",
+        "description": "Draft technical proposal for system integration",
+        "datetime": "2026-01-11T16:00:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+        "fields": [
+          { "label": "Status", "value": "Completed" }
+        ]
+      }
+    ],
+    "001xx000003DGbcAAG": [
+      {
+        "id": "act-401",
+        "type": "call",
+        "title": "Executive Briefing",
+        "description": "Strategy discussion with CFO",
+        "datetime": "2026-01-18T11:00:00Z",
+        "user": { "id": "005xx000001SvojAAC", "name": "David Kim" },
+        "fields": [
+          { "label": "Duration", "value": "30 minutes" },
+          { "label": "Result", "value": "Expansion approved" }
+        ]
+      },
+      {
+        "id": "act-402",
+        "type": "event",
+        "title": "Annual Contract Renewal",
+        "description": "Contract signing ceremony",
+        "datetime": "2026-01-16T15:00:00Z",
+        "user": { "id": "005xx000001SvojAAC", "name": "David Kim" },
+        "fields": [
+          { "label": "Location", "value": "Virtual - Teams Meeting" },
+          { "label": "Contract Value", "value": "$2.5M" }
+        ]
+      },
+      {
+        "id": "act-403",
+        "type": "email",
+        "title": "Renewal Terms Finalized",
+        "description": "Sent final contract with updated terms",
+        "datetime": "2026-01-14T10:30:00Z",
+        "user": { "id": "005xx000001SvojAAC", "name": "David Kim" }
+      },
+      {
+        "id": "act-404",
+        "type": "task",
+        "title": "Prepare renewal package",
+        "description": "Compile renewal documents and pricing",
+        "datetime": "2026-01-13T09:00:00Z",
+        "user": { "id": "005xx000001SvojAAC", "name": "David Kim" },
+        "fields": [
+          { "label": "Status", "value": "Completed" },
+          { "label": "Priority", "value": "High" }
+        ]
+      },
+      {
+        "id": "act-405",
+        "type": "call",
+        "title": "Pricing Negotiation",
+        "description": "Final pricing discussion with procurement",
+        "datetime": "2026-01-10T14:00:00Z",
+        "user": { "id": "005xx000001SvojAAC", "name": "David Kim" },
+        "fields": [
+          { "label": "Duration", "value": "55 minutes" },
+          { "label": "Result", "value": "5% discount approved" }
+        ]
+      }
+    ],
+    "001xx000003DGbdAAG": [
+      {
+        "id": "act-501",
+        "type": "call",
+        "title": "EdTech Discovery Call",
+        "description": "Initial call to discuss LMS requirements",
+        "datetime": "2026-01-17T13:00:00Z",
+        "user": { "id": "005xx000001SvokAAC", "name": "Emily Thompson" },
+        "fields": [
+          { "label": "Duration", "value": "40 minutes" },
+          { "label": "Result", "value": "Demo scheduled" }
+        ]
+      },
+      {
+        "id": "act-502",
+        "type": "email",
+        "title": "Education Case Studies",
+        "description": "Shared K-12 and higher ed implementation examples",
+        "datetime": "2026-01-16T11:00:00Z",
+        "user": { "id": "005xx000001SvokAAC", "name": "Emily Thompson" }
+      },
+      {
+        "id": "act-503",
+        "type": "task",
+        "title": "Research competitor analysis",
+        "description": "Compare features with Canvas and Blackboard",
+        "datetime": "2026-01-15T15:00:00Z",
+        "user": { "id": "005xx000001SvokAAC", "name": "Emily Thompson" },
+        "fields": [
+          { "label": "Status", "value": "In Progress" }
+        ]
+      }
+    ],
+    "001xx000003DGbeAAG": [
+      {
+        "id": "act-601",
+        "type": "event",
+        "title": "Partnership Strategy Meeting",
+        "description": "Discuss reseller agreement and territory",
+        "datetime": "2026-01-18T14:00:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+        "fields": [
+          { "label": "Location", "value": "Denver Office" },
+          { "label": "Duration", "value": "2 hours" }
+        ]
+      },
+      {
+        "id": "act-602",
+        "type": "call",
+        "title": "Channel Program Overview",
+        "description": "Explained partner tiers and benefits",
+        "datetime": "2026-01-15T10:00:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+        "fields": [
+          { "label": "Duration", "value": "35 minutes" },
+          { "label": "Result", "value": "Gold tier selected" }
+        ]
+      },
+      {
+        "id": "act-603",
+        "type": "email",
+        "title": "Partner Agreement Draft",
+        "description": "Sent channel partner agreement for review",
+        "datetime": "2026-01-14T16:30:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" }
+      }
+    ],
+    "001xx000003DGbfAAG": [
+      {
+        "id": "act-701",
+        "type": "call",
+        "title": "Retail Expansion Discussion",
+        "description": "Discussed rollout to 50 new locations",
+        "datetime": "2026-01-18T09:30:00Z",
+        "user": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" },
+        "fields": [
+          { "label": "Duration", "value": "1 hour" },
+          { "label": "Result", "value": "Pilot program approved" }
+        ]
+      },
+      {
+        "id": "act-702",
+        "type": "event",
+        "title": "Store Manager Training",
+        "description": "Regional training session for new POS system",
+        "datetime": "2026-01-16T09:00:00Z",
+        "user": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" },
+        "fields": [
+          { "label": "Location", "value": "Atlanta Training Center" },
+          { "label": "Attendees", "value": "25 store managers" },
+          { "label": "Duration", "value": "Full day" }
+        ]
+      },
+      {
+        "id": "act-703",
+        "type": "task",
+        "title": "Create training materials",
+        "description": "Develop retail-specific user guides",
+        "datetime": "2026-01-14T12:00:00Z",
+        "user": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" },
+        "fields": [
+          { "label": "Status", "value": "Completed" }
+        ]
+      },
+      {
+        "id": "act-704",
+        "type": "email",
+        "title": "Pilot Store Selection",
+        "description": "Confirmed 5 pilot locations for initial rollout",
+        "datetime": "2026-01-13T14:45:00Z",
+        "user": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" }
+      }
+    ],
+    "001xx000003DGbgAAG": [
+      {
+        "id": "act-801",
+        "type": "call",
+        "title": "Startup Assessment Call",
+        "description": "Initial conversation about AI platform needs",
+        "datetime": "2026-01-17T16:00:00Z",
+        "user": { "id": "005xx000001SvokAAC", "name": "Emily Thompson" },
+        "fields": [
+          { "label": "Duration", "value": "25 minutes" },
+          { "label": "Result", "value": "Sent pricing for startups" }
+        ]
+      },
+      {
+        "id": "act-802",
+        "type": "email",
+        "title": "Startup Program Details",
+        "description": "Information about startup pricing and credits",
+        "datetime": "2026-01-16T10:00:00Z",
+        "user": { "id": "005xx000001SvokAAC", "name": "Emily Thompson" }
+      }
+    ],
+    "001xx000003DGbhAAG": [
+      {
+        "id": "act-901",
+        "type": "event",
+        "title": "EMR Integration Workshop",
+        "description": "Technical workshop on EHR system integration",
+        "datetime": "2026-01-17T13:00:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+        "fields": [
+          { "label": "Location", "value": "Virtual Workshop" },
+          { "label": "Duration", "value": "3 hours" },
+          { "label": "Attendees", "value": "Technical team (8)" }
+        ]
+      },
+      {
+        "id": "act-902",
+        "type": "call",
+        "title": "FHIR API Discussion",
+        "description": "Technical call about healthcare data standards",
+        "datetime": "2026-01-15T11:00:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+        "fields": [
+          { "label": "Duration", "value": "50 minutes" },
+          { "label": "Result", "value": "POC scope defined" }
+        ]
+      },
+      {
+        "id": "act-903",
+        "type": "email",
+        "title": "Integration Documentation",
+        "description": "Sent FHIR R4 integration guides and API docs",
+        "datetime": "2026-01-14T09:00:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" }
+      },
+      {
+        "id": "act-904",
+        "type": "task",
+        "title": "Set up sandbox environment",
+        "description": "Create dev environment for integration testing",
+        "datetime": "2026-01-13T16:00:00Z",
+        "user": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+        "fields": [
+          { "label": "Status", "value": "Completed" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Service Console",
+  "theme": {
+    "brandColor": "#0070D2",
+    "headerColor": "#FFFFFF"
+  },
+  "navigation": [
+    { "label": "Home", "page": "home" },
+    { "label": "Accounts", "object": "Account" },
+    { "label": "Contacts", "object": "Contact" },
+    { "label": "Cases", "object": "Case" },
+    { "label": "Reports", "page": "reports", "icon": "utility:chart" },
+    { "label": "Dashboards", "page": "dashboards", "icon": "utility:dashboard" }
+  ]
+}

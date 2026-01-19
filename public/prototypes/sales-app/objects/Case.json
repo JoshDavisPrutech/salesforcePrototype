@@ -1,0 +1,27 @@
+{
+  "apiName": "Case",
+  "label": "Case",
+  "pluralLabel": "Cases",
+  "icon": "standard:case",
+  "nameField": "CaseNumber",
+  "fields": [
+    { "apiName": "CaseNumber", "label": "Case Number", "type": "text", "required": true },
+    { "apiName": "Subject", "label": "Subject", "type": "text", "required": true },
+    { "apiName": "Status", "label": "Status", "type": "picklist", "options": ["New", "Working", "Escalated", "On Hold", "Closed"] },
+    { "apiName": "Priority", "label": "Priority", "type": "picklist", "options": ["Low", "Medium", "High", "Critical"] },
+    { "apiName": "Origin", "label": "Case Origin", "type": "picklist", "options": ["Phone", "Email", "Web", "Chat"] },
+    { "apiName": "Type", "label": "Type", "type": "picklist", "options": ["Problem", "Feature Request", "Question", "Incident"] },
+    { "apiName": "Reason", "label": "Case Reason", "type": "picklist", "options": ["Installation", "Equipment Complexity", "Performance", "Breakdown", "Equipment Design", "Feedback", "Other"] },
+    { "apiName": "AccountId", "label": "Account Name", "type": "lookup", "referenceTo": "Account" },
+    { "apiName": "ContactId", "label": "Contact Name", "type": "lookup", "referenceTo": "Contact" },
+    { "apiName": "Description", "label": "Description", "type": "textarea" },
+    { "apiName": "InternalComments", "label": "Internal Comments", "type": "textarea" },
+    { "apiName": "SuppliedEmail", "label": "Web Email", "type": "email" },
+    { "apiName": "SuppliedPhone", "label": "Web Phone", "type": "phone" },
+    { "apiName": "SuppliedName", "label": "Web Name", "type": "text" }
+  ],
+  "recordTypes": [
+    { "name": "Support", "default": true },
+    { "name": "Inquiry" }
+  ]
+}

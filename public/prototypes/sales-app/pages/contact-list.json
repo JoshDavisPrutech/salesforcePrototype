@@ -1,0 +1,16 @@
+{
+  "type": "ListPage",
+  "object": "Contact",
+  "columns": [
+    { "field": "Name", "label": "Name", "sortable": true },
+    { "field": "Title", "label": "Title", "sortable": true },
+    { "field": "Email", "label": "Email", "sortable": true },
+    { "field": "Phone", "label": "Phone", "sortable": false },
+    { "field": "MailingCity", "label": "City", "sortable": true }
+  ],
+  "defaultSort": {
+    "field": "Name",
+    "direction": "asc"
+  },
+  "pageSize": 25
+}

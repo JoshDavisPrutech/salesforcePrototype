@@ -1,0 +1,52 @@
+{
+  "type": "RecordPage",
+  "object": "Contact",
+  "layout": "TwoColumn",
+  "header": {
+    "type": "RecordHeader",
+    "showHighlights": true,
+    "highlightFields": ["Title", "Email", "Phone"]
+  },
+  "leftRegions": [
+    {
+      "type": "Tabs",
+      "tabs": [
+        {
+          "label": "Details",
+          "sections": [
+            {
+              "label": "Contact Information",
+              "columns": 2,
+              "fields": ["Name", "Title", "Department", "Email", "Phone", "MobilePhone"]
+            },
+            {
+              "label": "Mailing Address",
+              "columns": 2,
+              "fields": ["MailingStreet", "MailingCity", "MailingState", "MailingPostalCode", "MailingCountry"]
+            },
+            {
+              "label": "Additional Information",
+              "columns": 2,
+              "fields": ["LeadSource", "Description"],
+              "collapsible": true,
+              "collapsed": true
+            }
+          ]
+        },
+        {
+          "label": "Activity",
+          "sections": [
+            {
+              "label": "Upcoming Activities",
+              "columns": 1,
+              "fields": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rightRegions": [
+    { "type": "RelatedList", "object": "Opportunity", "relationship": "Opportunities", "columns": ["Name", "Amount", "StageName"], "limit": 5 }
+  ]
+}

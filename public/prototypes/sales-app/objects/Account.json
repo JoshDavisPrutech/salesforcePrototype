@@ -1,0 +1,26 @@
+{
+  "apiName": "Account",
+  "label": "Account",
+  "pluralLabel": "Accounts",
+  "icon": "standard:account",
+  "nameField": "Name",
+  "fields": [
+    { "apiName": "Name", "label": "Account Name", "type": "text", "required": true },
+    { "apiName": "Industry", "label": "Industry", "type": "picklist", "options": ["Technology", "Finance", "Healthcare", "Manufacturing", "Retail", "Media", "Energy", "Education"] },
+    { "apiName": "Type", "label": "Type", "type": "picklist", "options": ["Prospect", "Customer - Direct", "Customer - Channel", "Channel Partner / Reseller", "Installation Partner", "Technology Partner", "Other"] },
+    { "apiName": "Phone", "label": "Phone", "type": "phone" },
+    { "apiName": "Website", "label": "Website", "type": "url" },
+    { "apiName": "AnnualRevenue", "label": "Annual Revenue", "type": "currency" },
+    { "apiName": "NumberOfEmployees", "label": "Employees", "type": "number" },
+    { "apiName": "BillingStreet", "label": "Billing Street", "type": "textarea" },
+    { "apiName": "BillingCity", "label": "Billing City", "type": "text" },
+    { "apiName": "BillingState", "label": "Billing State/Province", "type": "text" },
+    { "apiName": "BillingPostalCode", "label": "Billing Zip/Postal Code", "type": "text" },
+    { "apiName": "BillingCountry", "label": "Billing Country", "type": "text" },
+    { "apiName": "Description", "label": "Description", "type": "textarea" }
+  ],
+  "recordTypes": [
+    { "name": "Business", "default": true },
+    { "name": "Partner" }
+  ]
+}

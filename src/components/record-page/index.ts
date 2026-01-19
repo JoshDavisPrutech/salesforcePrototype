@@ -1,0 +1,8 @@
+export { RecordPage } from './RecordPage'
+export { RecordHeader } from './RecordHeader'
+export { RecordTabs } from './RecordTabs'
+export { FieldSection } from './FieldSection'
+export { Field } from './Field'
+export { RelatedList } from './RelatedList'
+export { QuickActions } from './QuickActions'
+export { ApprovalProcess } from './ApprovalProcess'

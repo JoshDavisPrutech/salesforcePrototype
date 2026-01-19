@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \" import json, sys data = json.load\\(sys.stdin\\) for entry in data[''log''][''entries'']: url = entry[''request''][''url''] if ''firestore'' in url or ''firebase'' in url: print\\(f\"\"URL: {url[:100]}...\"\"\\) if ''response'' in entry and ''content'' in entry[''response'']: content = entry[''response''].get\\(''content'', {}\\) if content.get\\(''text''\\): print\\(f\"\" Response \\(first 500 chars\\): {content[''text''][:500]}\"\"\\) print\\(\\) \")",
+      "Bash(python3 -c \" import json, sys, urllib.parse data = json.load\\(sys.stdin\\) for entry in data[''log''][''entries'']: url = entry[''request''][''url''] if ''firestore'' in url.lower\\(\\) and ''Listen'' in url: if ''response'' in entry and ''content'' in entry[''response'']: content = entry[''response''].get\\(''content'', {}\\) text = content.get\\(''text'', ''''\\) if ''documentChange'' in text and len\\(text\\) > 1000: print\\(''=''*80\\) print\\(f''URL: {url[:80]}''\\) print\\(text[:4000]\\) print\\(\\) \")",
+      "Bash(python3:*)"
+    ]
+  }
+}

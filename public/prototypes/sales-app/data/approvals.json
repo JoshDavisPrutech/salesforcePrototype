@@ -1,0 +1,176 @@
+{
+  "approvals": {
+    "001xx000003DGbYAAW": {
+      "id": "04i000000000001AAA",
+      "recordId": "001xx000003DGbYAAW",
+      "processName": "Account Approval Process",
+      "status": "pending",
+      "currentStep": 1,
+      "totalSteps": 3,
+      "submittedBy": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" },
+      "submittedDate": "2026-01-15T10:30:00Z",
+      "steps": [
+        {
+          "id": "04g000000000001AAA",
+          "stepNumber": 0,
+          "name": "Manager Review",
+          "status": "approved",
+          "assignedTo": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+          "completedBy": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+          "completedDate": "2026-01-15T14:22:00Z",
+          "comments": "Approved - all documentation looks complete."
+        },
+        {
+          "id": "04g000000000002AAA",
+          "stepNumber": 1,
+          "name": "Director Approval",
+          "status": "pending",
+          "assignedTo": { "id": "005xx000001SvoiAAC", "name": "Jennifer Walsh" }
+        },
+        {
+          "id": "04g000000000003AAA",
+          "stepNumber": 2,
+          "name": "Final Review",
+          "status": "draft",
+          "assignedTo": { "id": "005xx000001SvojAAC", "name": "David Kim" }
+        }
+      ],
+      "history": [
+        {
+          "id": "04h000000000001AAA",
+          "action": "submitted",
+          "actor": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" },
+          "timestamp": "2026-01-15T10:30:00Z",
+          "comments": "Please review and approve this account update."
+        },
+        {
+          "id": "04h000000000002AAA",
+          "action": "approved",
+          "actor": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+          "timestamp": "2026-01-15T14:22:00Z",
+          "stepName": "Manager Review",
+          "comments": "Approved - all documentation looks complete."
+        }
+      ],
+      "isCurrentUserApprover": true,
+      "canSubmit": false,
+      "canRecall": true
+    },
+    "001xx000003DGbZAAW": {
+      "id": "04i000000000002AAA",
+      "recordId": "001xx000003DGbZAAW",
+      "processName": "Enterprise Account Approval",
+      "status": "approved",
+      "currentStep": 2,
+      "totalSteps": 2,
+      "submittedBy": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" },
+      "submittedDate": "2026-01-10T09:00:00Z",
+      "steps": [
+        {
+          "id": "04g000000000004AAA",
+          "stepNumber": 0,
+          "name": "Sales Manager Review",
+          "status": "approved",
+          "assignedTo": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+          "completedBy": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+          "completedDate": "2026-01-10T11:30:00Z",
+          "comments": "Looks good."
+        },
+        {
+          "id": "04g000000000005AAA",
+          "stepNumber": 1,
+          "name": "VP Approval",
+          "status": "approved",
+          "assignedTo": { "id": "005xx000001SvojAAC", "name": "David Kim" },
+          "completedBy": { "id": "005xx000001SvojAAC", "name": "David Kim" },
+          "completedDate": "2026-01-11T16:45:00Z",
+          "comments": "Approved for enterprise tier."
+        }
+      ],
+      "history": [
+        {
+          "id": "04h000000000003AAA",
+          "action": "submitted",
+          "actor": { "id": "005xx000001SvogAAC", "name": "Sarah Chen" },
+          "timestamp": "2026-01-10T09:00:00Z"
+        },
+        {
+          "id": "04h000000000004AAA",
+          "action": "approved",
+          "actor": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+          "timestamp": "2026-01-10T11:30:00Z",
+          "stepName": "Sales Manager Review",
+          "comments": "Looks good."
+        },
+        {
+          "id": "04h000000000005AAA",
+          "action": "approved",
+          "actor": { "id": "005xx000001SvojAAC", "name": "David Kim" },
+          "timestamp": "2026-01-11T16:45:00Z",
+          "stepName": "VP Approval",
+          "comments": "Approved for enterprise tier."
+        }
+      ],
+      "isCurrentUserApprover": false,
+      "canSubmit": false,
+      "canRecall": false
+    },
+    "001xx000003DGbbAAG": {
+      "id": "04i000000000003AAA",
+      "recordId": "001xx000003DGbbAAG",
+      "processName": "Account Modification Approval",
+      "status": "rejected",
+      "currentStep": 1,
+      "totalSteps": 2,
+      "submittedBy": { "id": "005xx000001SvokAAC", "name": "Emily Thompson" },
+      "submittedDate": "2026-01-12T14:00:00Z",
+      "steps": [
+        {
+          "id": "04g000000000006AAA",
+          "stepNumber": 0,
+          "name": "Manager Review",
+          "status": "approved",
+          "assignedTo": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+          "completedBy": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+          "completedDate": "2026-01-12T15:30:00Z"
+        },
+        {
+          "id": "04g000000000007AAA",
+          "stepNumber": 1,
+          "name": "Finance Review",
+          "status": "rejected",
+          "assignedTo": { "id": "005xx000001SvolAAC", "name": "Robert Chen" },
+          "completedBy": { "id": "005xx000001SvolAAC", "name": "Robert Chen" },
+          "completedDate": "2026-01-13T09:15:00Z",
+          "comments": "Missing required financial documentation. Please resubmit with updated records."
+        }
+      ],
+      "history": [
+        {
+          "id": "04h000000000006AAA",
+          "action": "submitted",
+          "actor": { "id": "005xx000001SvokAAC", "name": "Emily Thompson" },
+          "timestamp": "2026-01-12T14:00:00Z"
+        },
+        {
+          "id": "04h000000000007AAA",
+          "action": "approved",
+          "actor": { "id": "005xx000001SvohAAC", "name": "Michael Roberts" },
+          "timestamp": "2026-01-12T15:30:00Z",
+          "stepName": "Manager Review"
+        },
+        {
+          "id": "04h000000000008AAA",
+          "action": "rejected",
+          "actor": { "id": "005xx000001SvolAAC", "name": "Robert Chen" },
+          "timestamp": "2026-01-13T09:15:00Z",
+          "stepName": "Finance Review",
+          "comments": "Missing required financial documentation. Please resubmit with updated records."
+        }
+      ],
+      "isCurrentUserApprover": false,
+      "canSubmit": true,
+      "canRecall": false
+    }
+  }
+}

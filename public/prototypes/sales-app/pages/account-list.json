@@ -1,0 +1,17 @@
+{
+  "type": "ListPage",
+  "object": "Account",
+  "columns": [
+    { "field": "Name", "label": "Account Name", "sortable": true },
+    { "field": "Industry", "label": "Industry", "sortable": true },
+    { "field": "Type", "label": "Type", "sortable": true },
+    { "field": "Phone", "label": "Phone", "sortable": false },
+    { "field": "AnnualRevenue", "label": "Annual Revenue", "sortable": true },
+    { "field": "BillingCity", "label": "City", "sortable": true }
+  ],
+  "defaultSort": {
+    "field": "Name",
+    "direction": "asc"
+  },
+  "pageSize": 25
+}

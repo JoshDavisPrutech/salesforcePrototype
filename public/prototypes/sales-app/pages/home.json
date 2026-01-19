@@ -1,0 +1,23 @@
+{
+  "type": "HomePage",
+  "widgets": [
+    {
+      "type": "RecordList",
+      "title": "Recent Accounts",
+      "size": "medium",
+      "config": {
+        "object": "Account",
+        "limit": 5
+      }
+    },
+    {
+      "type": "RecordList",
+      "title": "Recent Opportunities",
+      "size": "medium",
+      "config": {
+        "object": "Opportunity",
+        "limit": 5
+      }
+    }
+  ]
+}

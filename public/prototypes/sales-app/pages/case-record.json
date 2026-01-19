@@ -1,0 +1,52 @@
+{
+  "type": "RecordPage",
+  "object": "Case",
+  "layout": "TwoColumn",
+  "header": {
+    "type": "RecordHeader",
+    "showHighlights": true,
+    "highlightFields": ["Status", "Priority", "AccountId"]
+  },
+  "leftRegions": [
+    {
+      "type": "Tabs",
+      "tabs": [
+        {
+          "label": "Details",
+          "sections": [
+            {
+              "label": "Case Information",
+              "columns": 2,
+              "fields": ["CaseNumber", "Subject", "Status", "Priority", "Origin", "Type", "Reason"]
+            },
+            {
+              "label": "Contact Information",
+              "columns": 2,
+              "fields": ["AccountId", "ContactId", "SuppliedEmail", "SuppliedPhone", "SuppliedName"]
+            },
+            {
+              "label": "Description Information",
+              "columns": 1,
+              "fields": ["Description", "InternalComments"],
+              "collapsible": true,
+              "collapsed": false
+            }
+          ]
+        },
+        {
+          "label": "Related Lists",
+          "components": [
+            { "type": "RelatedList", "object": "CaseComment", "relationship": "CaseComments", "columns": ["CommentBody", "CreatedBy", "CreatedDate"], "limit": 10 }
+          ]
+        }
+      ]
+    }
+  ],
+  "rightRegions": [
+    {
+      "type": "ActivityTimeline",
+      "title": "Activity",
+      "showFilter": true
+    }
+  ]
+}
